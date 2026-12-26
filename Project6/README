@@ -1,0 +1,8 @@
+STUDENT’S NAME: PHUONG DAO
+CODING PROJECT 6: FIR filter design
+
+Objective: Explore three methods of FIR filter design: frequency-sampling, the Parks-McClellan optimal equiripple algorithm, and windowing an ideal response. 
+In the first part of the project, write code to design filters using the frequency-sampling approach and will investigate how the definition of the transition 
+band affects their performance. In the second part of the project, use existing MATLAB tools to design an equiripple filter. In the third part of the project, 
+design the same filter designed in the second part of the project, but using a window-based approach. Finally, compare the filter lengths required to meet the 
+provided specification.
